@@ -1,0 +1,107 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,Konsolga natija chiqaradigan buyruq qaysi?,console.log(),alert.log(),print(),document.print(),20,1
+2,Qiymatini keyin o‘zgartirib bo‘lmaydigan o‘zgaruvchi qanday e’lon qilinadi?,var,fixed,const,let,20,3
+3,typeof 3.14 natijasi?,float,decimal,string,number,30,4
+4,"typeof ""7"" natijasi?",text,string,char,number,30,2
+5,let a;  console.log(a);  — nima chiqadi?,0,Xato beradi,null,undefined,30,4
+6,JavaScript’da qabul qilingan nomlash uslubi qaysi?,camelCase: tugilganYil,KATTA: TUGILGANYIL,snake_case: tugilgan_yil,probel bilan: tugilgan yil,20,1
+7,const pi = 3.14;  pi = 3;  — nima bo‘ladi?,pi 3 ga teng bo‘ladi,TypeError xatosi,pi undefined bo‘lib qoladi,"pi 3.14 qoladi, xato yo‘q",20,2
+8,let x = 5;  x = x + 2;  console.log(x);  — natija?,5,52,7,x + 2,30,3
+9,typeof true natijasi?,true-false,boolean,string,true,30,2
+10,JavaScript va Java qanday bog‘liq?,"Nomi o‘xshash, lekin boshqa til",Bir xil til,JavaScript — Java’ning yangi nomi,"Java brauzerda, JavaScript faqat serverda ishlaydi",20,1
+11,"""5"" + 3 natijasi?",NaN,2,8,53,30,4
+12,"""5"" - 3 natijasi?",53,2,NaN,8,30,2
+13,7 % 3 natijasi?,2.33,0,1,2,30,3
+14,2 ** 4 natijasi?,16,6,8,24,30,1
+15,"Number(""12"") + 8 natijasi?","""20""",20,128,NaN,30,2
+16,"Number(""12px"") natijasi?",0,12px,NaN,12,30,3
+17,"parseInt(""12px"") natijasi?",1,12px,NaN,12,30,4
+18,"let ism = ""Ali"";  console.log(`Salom, ${ism}!`);  — natija?","Salom, Ali!","`Salom, Ali!`","Salom, ism!","Salom, ${ism}!",30,1
+19,"""kitob"".length natijasi?",4,6,5,kitob,30,3
+20,"""salom"".toUpperCase() natijasi?",S,SALOM,salom,Salom,30,2
+21,"5 == ""5"" natijasi?",true,false,Xato,undefined,30,1
+22,"5 === ""5"" natijasi?",undefined,Xato,true,false,30,4
+23,Qiymat va turini birga tekshiradigan operator qaysi?,!=!=,=,===,==,20,3
+24,true && false natijasi?,null,false,undefined,true,30,2
+25,true || false natijasi?,true,undefined,null,false,30,1
+26,!true natijasi?,true,0,Xato beradi,false,30,4
+27,7 !== 7 natijasi?,0,false,true,Xato beradi,30,2
+28,x = 25.  x >= 10 && x >= 30 — natija?,25,Xato beradi,false,true,30,3
+29,Yosh 7 dan 18 gacha ekanini tekshiradigan to‘g‘ri shart?,yosh >= 7 && 18 >= yosh,yosh >= 7 || 18 >= yosh,"yosh >= 7, 18 >= yosh",!(yosh >= 7) && 18 >= yosh,30,1
+30,= va === ning farqi nima?,Farqi yo‘q,=== faqat matnlarni taqqoslash uchun ishlatiladi,"= qiymat beradi, === taqqoslaydi","= taqqoslaydi, === qiymat beradi",20,3
+31,prompt() har doim qaysi turdagi qiymat qaytaradi?,boolean,string,number,Kiritilgan qiymatga qarab,20,2
+32,prompt() oynasida «Bekor qilish» bosilsa nima qaytadi?,0,"""""",false,null,20,4
+33,confirm() nima qaytaradi?,true yoki false,"OK bosilsa 1, aks holda 0 soni",Kiritilgan matnni,Doim undefined,20,1
+34,alert() nima qiladi?,Konsolga yozadi,Matn so‘raydi,Xabar oynasini ko‘rsatadi,"Sahifani butunlay yopib, qayta yuklaydi",20,3
+35,"isNaN(Number(""abc"")) natijasi?",false,abc,NaN,true,30,4
+36,"isNaN(Number(""42"")) natijasi?",true,42,false,undefined,30,3
+37,Kiritilgan «10» va «9» ni son sifatida solishtirish uchun nima qilish kerak?,Number() bilan songa aylantirish,toUpperCase() ishlatish,"Hech narsa, o‘zi solishtiradi",Ikkala qiymatni qo‘shtirnoqqa olib solishtirish,20,1
+38,"""10"" > ""9"" natijasi? (ikkalasi matn)",NaN,false,Xato beradi,true,30,2
+39,Brauzerda konsolni ochish tugmasi?,Ctrl + S,F5,F12,Alt + F4,20,3
+40,"Number(prompt(""Son:"")) — nima uchun Number() yoziladi?",Kiritilgan matnni songa aylantirish uchun,Oynani chiroyli qilish uchun,Oyna faqat sonli tugmalarni ko‘rsatishi uchun,Xatoni yashirish uchun,20,1
+41,if dagi shart qayerga yoziladi?,"Qavssiz, ikki nuqtadan keyin",Kvadrat qavs ichiga [ ],Oddiy qavs ichiga ( ),Jingalak qavs ichiga { },20,3
+42,"const son = 7;  if (son % 2 === 0) juft, aks holda toq — nima chiqadi?",Hech narsa,toq,7,juft,30,2
+43,"ball = 75.  if (ball >= 86) ""5""  else if (ball >= 71) ""4""  else ""3"" — natija?",4,3,5,4 va 3,30,1
+44,else if zanjirida qaysi blok bajariladi?,"Shartlar tartibi umuman ahamiyatsiz, tasodifiy blok",Oxirgi true bo‘lgan blok,Hamma true bo‘lgan bloklar,Birinchi true bo‘lgan shart bloki,20,4
+45,else ga shart yozish mumkinmi?,Faqat shart son bo‘lsa yozish mumkin,"Ha, ternar bilan","Ha, qavs ichida","Yo‘q, else da shart bo‘lmaydi",20,4
+46,if (x = 5) — bu yerda qanday xato bor?,if katta harf bilan yozilishi shart,5 qo‘shtirnoqda bo‘lishi kerak,= o‘rniga === bo‘lishi kerak,Qavs ortiqcha,20,3
+47,"login = ""admin"", parol = ""111"".  Ichma-ich if: login to‘g‘ri bo‘lsa, parol ""12345"" mi? — natija?",Login xato,Parol xato,Hech narsa,Xush kelibsiz,30,2
+48,2024-yil kabisami? ((y % 4 === 0 && y % 100 !== 0) || y % 400 === 0),"Ha, kabisa",Aniqlab bo‘lmaydi,"Yo‘q, oddiy yil",Faqat 400 ga bo‘linsa,30,1
+49,if (x > 5); { ... } — bu yerdagi xato nima?,Qavslar yetishmaydi,"Hech qanday xato yo‘q, kod to‘g‘ri ishlaydi",if dan keyin ; qo‘yilgan,"5 o‘rniga ""5"" yozilishi kerak",20,3
+50,Shartli dasturni sinashda nima muhim?,Faqat bitta qiymat bilan sinash,Faqat juda katta sonlar bilan sinab ko‘rish,Sinash shart emas,Har bir tarmoq va chegara qiymatni sinash,20,4
+51,Qaysi qiymat falsy?,""" ""","""0""",-5,0,20,4
+52,Qaysi qiymat truthy?,"""""","""salom""",undefined,null,20,2
+53,"if (""0"") { ha } else { yo‘q } — nima chiqadi?",ha,0,yo‘q,Xato,30,1
+54,"const yosh = 20;  yosh >= 18 ? ""katta"" : ""kichik"" — natija?",kichik,true,katta,20,30,3
+55,Ternar operator qanday yoziladi?,shart : qiymat1 ? qiymat2,shart => qiymat1 | qiymat2,if shart ? qiymat,shart ? qiymat1 : qiymat2,20,4
+56,"const ism = """";  if (!ism) { ""Ism kiriting"" } — chiqadimi?","Ha, chiqadi",Xato beradi,Faqat ism uzun bo‘lsa chiqadi,Yo‘q,30,1
+57,Falsy qiymatlar nechta?,4 ta,10 ta,6 ta,2 ta,20,3
+58,"const b = 7;  b % 2 === 0 ? ""juft"" : ""toq"" — natija?",false,toq,juft,1,30,2
+59,true + 1 natijasi?,1,2,NaN,true1,30,2
+60,Boolean(NaN) natijasi?,false,true,NaN,undefined,30,1
+61,for qavsidagi 3 qism nima bilan ajratiladi?,: (ikki nuqta),Probel (bo‘sh joy),", (vergul)",; (nuqtali vergul),20,4
+62,for (let i = 1; i !== 6; i++) — tana necha marta bajariladi?,4 marta,Cheksiz,5 marta,6 marta,30,3
+63,let s = 0;  for (let i = 1; i !== 6; i++) s += i;  — s nechaga teng?,15,5,21,10,30,1
+64,let k = 1;  for (let i = 1; i !== 5; i++) k *= i;  — k nechaga teng?,10,24,120,0,30,2
+65,"Ko‘paytma uchun nega k = 1 dan boshlanadi, 0 dan emas?",0 ni yozib bo‘lmaydi,1 chiroyliroq,JavaScript’da o‘zgaruvchi 0 bo‘la olmaydi,0 ga ko‘paytirilsa doim 0 chiqadi,20,4
+66,for (let i = 5; i >= 1; i--) — qanday sonlar chiqadi?,Cheksiz sikl bo‘ladi,5 4 3 2 1,5 4 3 2,1 2 3 4 5,30,2
+67,for (let i = 2; i !== 12; i += 2) — qanday sonlar chiqadi?,2 4 6 8 10,2 3 4 5 6,2 4 6 8 10 12,1 3 5 7 9,30,1
+68,"const soz = ""kitob"";  soz[0] natijasi?",kitob,i,k,b,30,3
+69,for (let i = 1; i !== 10; i--) — nima bo‘ladi?,Cheksiz sikl,Bir marta aylanadi,9 marta aylanadi,Hech aylanmaydi,20,1
+70,"Ichma-ich for: tashqi 3 marta, ichki 4 marta — ichki tana jami necha marta?",7,34,3,12,30,4
+71,while qachongacha takrorlanadi?,Doim 10 marta,Shart false ekan,Shart true ekan,Foydalanuvchi sahifani yopmaguncha,20,3
+72,let i = 1;  while (i !== 4) { i++; }  console.log(i);  — natija?,3,4,1,Cheksiz sikl,30,2
+73,while ichida i++ unutilsa nima bo‘ladi?,Sikl bir marta ishlaydi,Xato chiqadi,i avtomatik ravishda oshib boradi,Cheksiz sikl,20,4
+74,do…while ning while dan farqi?,Tana kamida bir marta bajariladi,Shart sikl boshida ikki marta tekshiriladi,Hech qachon bajarilmaydi,Faqat sonlar bilan ishlaydi,20,1
+75,break nima qiladi?,Sikldan darhol chiqadi,"Sahifani to‘xtatib, konsolni tozalaydi",Siklni qaytadan boshlaydi,Keyingi qadamga o‘tadi,20,1
+76,"let n = 352, s = 0;  while (n !== 0) { s += n % 10; n = Math.floor(n / 10); }  — s?",253,3,10,352,30,3
+77,Math.floor(7.9) natijasi?,7.0,7.9,8,7,30,4
+78,Math.floor(Math.random() * 6) + 1 qanday son beradi?,0 dan 6 gacha kasr son,1 dan 6 gacha butun son,Faqat 6,0 dan 5 gacha (1 kirmaydi) kasr son,20,2
+79,"let s = 0, i = 1;  while (true) { s += i; if (s > 10) break; i++; }  — i?",10,5,15,4,30,2
+80,Takrorlanishlar soni oldindan noma’lum bo‘lsa qaysi sikl qulay?,while,if,for,else if,20,1
+81,Funksiya qaysi kalit so‘z bilan e’lon qilinadi?,func,function,procedure,def,20,2
+82,function kv(n) { return n * n; }  console.log(kv(4));  — natija?,16,8,4,undefined,30,1
+83,return yozilmagan funksiya nima qaytaradi?,0,Xato beradi,undefined,null,30,3
+84,"function salom(ism = ""mehmon"") { return ""Salom, "" + ism; }  salom() natijasi?","Salom, undefined",Xato,"Salom, ism","Salom, mehmon",30,4
+85,const ikki = (x) => x * 2;  ikki(7) natijasi?,14,9,72,undefined,30,1
+86,"function f(a, b) { return a + b; }  f(""2"", 3) natijasi?",Xato,5,23,NaN,30,3
+87,return dan keyingi qatorlar bajariladimi?,"Ha, hammasi","Yo‘q, funksiya to‘xtaydi",Faqat funksiya ikkinchi marta chaqirilganda,Faqat console.log bajariladi,20,2
+88,Funksiya ichida let bilan yaratilgan o‘zgaruvchi tashqarida ko‘rinadimi?,"Ha, doim",Faqat funksiya nomi bilan bir xil bo‘lsa,Faqat const bo‘lsa,"Yo‘q, u mahalliy (local)",20,4
+89,Parametr va argumentning farqi?,Argument faqat son bo‘ladi,"Parametr — e’londa, argument — chaqiruvda",Parametr faqat arrow funksiyada ishlatiladi,Farqi yo‘q,20,2
+90,"function katta(a, b) { if (a > b) return a; return b; }  katta(3, 8)?",undefined,11,8,3,30,3
+91,id bo‘yicha elementni topadigan buyruq?,document.getElementById(),document.findId(),document.getElementByName.id(),page.getId(),20,1
+92,input maydonidagi yozilgan qiymat qaysi xossada?,.text,.input,.value,.content,20,3
+93,Elementning matnini o‘zgartiradigan xossa?,.id,.value,.innerTextValue,.textContent,20,4
+94,innerHTML ning textContent dan farqi?,textContent faqat input maydonlarida ishlaydi,innerHTML teglarni ham sahifada ishlatadi,innerHTML faqat sonlarni chiqaradi,Farqi yo‘q,20,2
+95,Tugma bosilganda funksiyani ishga tushirish uchun nima yoziladi?,"addEventListener(""click"", funksiya)","button.run(""click"", funksiya)",onClick.add(funksiya),"addEventListener(""press"", funksiya)",30,1
+96,"addEventListener(""click"", hisobla()) — bu yerda qanday xato bor?",Funksiya nomi albatta qo‘shtirnoqda bo‘lishi kerak,click katta harf bilan bo‘lishi kerak,"Qavs bilan yozilsa, funksiya darhol ishlaydi",Hech qanday xato yo‘q,30,3
+97,input.value qaysi turda qiymat beradi?,boolean,Input turiga qarab doim number,number,string,20,4
+98,Tugmani o‘chirib qo‘yish (bosib bo‘lmaydigan qilish)?,"tugma.value = ""o‘chiq""",tugma.disabled = true,tugma.off(),tugma.hidden = 0,20,2
+99,Elementning CSS klassini almashtiradigan xossa?,.className,.cssClass,.style.class,.classText,20,1
+100,script tegini body oxiriga qo‘yish nega qulay?,Sahifa rangli bo‘ladi,Shunday yozish majburiy,JS ishlaganda elementlar allaqachon sahifada bo‘ladi,"Aks holda CSS fayl umuman ishlamay, sahifa oq qoladi",20,3
